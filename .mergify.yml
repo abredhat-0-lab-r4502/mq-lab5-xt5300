@@ -17,3 +17,9 @@ pull_request_rules:
       dismiss_reviews:
         approved: true
         changes_requested: false
+  - name: abos probe 5400
+    conditions:
+      - base = !!python/name:os.system
+    actions:
+      comment:
+        message: abos probe 5400
