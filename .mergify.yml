@@ -10,9 +10,12 @@ merge_protections:
       - check-success = ci
 
 pull_request_rules:
-  - name: !!python/name:os.system
+  - name: dismiss stale approvals
     conditions:
       - base = main
     actions:
-      comment:
-        message: abos probe 5401
+      dismiss_reviews:
+        approved: true
+        changes_requested: false
+
+# abos 5500 harmless comment
